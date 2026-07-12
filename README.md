@@ -78,9 +78,6 @@ AI_Application_Project/
 │
 ├── data/
 │   ├── egypt_tourism_gpt2_plain_text.txt
-│   ├── egypt_tourism_finetune_dataset.csv
-│   ├── egypt_tourism_finetune_chat_style.jsonl
-│   └── egypt_tourism_finetune_gpt2_style.jsonl
 │
 ├── egypt-tourism-qwen-lora/
 │   └── egypt-tourism-qwen-lora/
@@ -99,11 +96,10 @@ AI_Application_Project/
 ├── AI_App_Chatbot.ipynb
 ├── AI_App_GAN (1).ipynb
 │
-├── generated_Great_Pyramid_of_Giza.png
-├── generated_Bent_Pyramid.png
-├── 1.png
-├── 2.png
-└── 3.png
+└── Results/
+│   ├── img1.jpeg
+│   ├── img2.jpeg
+│   ├── img3.jpeg
 ```
 
 ## Datasets
@@ -115,9 +111,6 @@ The chatbot text dataset was created manually for this project. It contains Egyp
 Dataset files:
 
 - `data/egypt_tourism_gpt2_plain_text.txt`
-- `data/egypt_tourism_finetune_dataset.csv`
-- `data/egypt_tourism_finetune_chat_style.jsonl`
-- `data/egypt_tourism_finetune_gpt2_style.jsonl`
 
 The dataset includes questions such as:
 
@@ -276,79 +269,6 @@ http://127.0.0.1:8000
 
 Do not open `web/index.html` directly unless the backend server is also running.
 
-## Important Notes About Model Files
-
-Some model files may be too large for normal GitHub upload. If GitHub rejects them, use one of these options:
-
-- Git LFS
-- Google Drive
-- Hugging Face Hub
-- Kaggle Dataset
-
-Recommended large files to host externally if needed:
-
-- `egypt-tourism-qwen-lora/egypt-tourism-qwen-lora/adapter_model.safetensors`
-- `egypt_landmarks_cgan/conditional_generator.pth`
-- `egypt_landmarks_cgan/conditional_discriminator.pth`
-
-If you host model files externally, add download links here:
-
-```text
-Qwen LoRA Adapter: ADD_LINK_HERE
-CGAN Generator: ADD_LINK_HERE
-CGAN Discriminator: ADD_LINK_HERE
-```
-
-## Files Recommended for GitHub
-
-Upload:
-
-- `app.py`
-- `requirements.txt`
-- `README.md`
-- `web/`
-- `data/egypt_tourism_gpt2_plain_text.txt`
-- `data/egypt_tourism_finetune_dataset.csv`
-- `data/egypt_tourism_finetune_chat_style.jsonl`
-- `data/egypt_tourism_finetune_gpt2_style.jsonl`
-- `egypt_landmarks_cgan/cgan_config.json`
-- `egypt_landmarks_cgan/class_mapping.json`
-- `AI_App_Chatbot.ipynb`
-- `AI_App_GAN (1).ipynb`
-- Small demo/result images if needed
-
-Avoid uploading:
-
-- `__pycache__/`
-- `generated_images/`
-- `cgan_outputs/`
-- `*.zip`
-- Training checkpoints
-- Optimizer/scheduler state files
-- Full `data/images/` folder unless you use Git LFS or external hosting
-
-## Suggested `.gitignore`
-
-```gitignore
-__pycache__/
-*.pyc
-venv/
-.env
-
-generated_images/
-cgan_outputs/
-*.zip
-
-egypt-tourism-qwen-lora/**/checkpoint-*/
-**/optimizer.pt
-**/scheduler.pt
-**/rng_state.pth
-**/trainer_state.json
-**/scaler.pt
-**/training_args.bin
-
-data/images/
-```
 
 ## Notebooks
 
@@ -360,24 +280,6 @@ The project includes two notebooks:
 - `AI_App_GAN (1).ipynb`
   - Used for Conditional GAN training, class mapping, and generated image testing.
 
-## Results
-
-The project includes result/demo images:
-
-- `1.png`
-- `2.png`
-- `3.png`
-- `generated_Great_Pyramid_of_Giza.png`
-- `generated_Bent_Pyramid.png`
-
-These can be used in the GitHub README, project report, or presentation.
-
-## Limitations
-
-- The chatbot quality depends on the handmade dataset size and coverage.
-- The CGAN can only generate images for classes included in the trained class mapping.
-- Generated images are low-resolution compared with modern diffusion models.
-- Some model files may need external hosting because of GitHub file size limits.
 
 ## Future Improvements
 
@@ -395,8 +297,8 @@ Educational AI application prototype.
 
 ## License
 
-Add your preferred license here, such as MIT License, if you plan to make the repository public.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
-Add your name, student ID, university, and contact information here.
+Amr Ali Amin Zakzouk , Egyption Russian University (ERU), 01556938996.
