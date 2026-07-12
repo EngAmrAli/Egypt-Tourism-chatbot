@@ -1,0 +1,7 @@
+torch
+torchvision
+transformers
+peft
+accelerate
+safetensors
+pillow
